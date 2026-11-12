@@ -49,9 +49,12 @@ def check(root, baseurl):
     canonical = urlsplit(home.canonical or "/")
     prefix = (baseurl if baseurl is not None else canonical.path).rstrip("/")
     origin = f"{canonical.scheme}://{canonical.netloc}" if canonical.netloc else "http://local.test"
-    for path in ("index.html", "research/index.html", "publications/index.html", "404.html"):
+    for path in ("index.html", "404.html"):
         if root / path not in pages:
             errors.append(f"Missing page: {path}")
+    for path in ("research/index.html", "publications/index.html"):
+        if root / path in pages:
+            errors.append(f"Removed page is still generated: {path}")
     for path, page in pages.items():
         relative = path.relative_to(root).as_posix()
         for index, block in enumerate(page.json_ld, start=1):
@@ -82,10 +85,9 @@ def check(root, baseurl):
         for placeholder in ("You R. Name", "you@example.com", "Write your biography here", "Albert Einstein", "555 your office"):
             if placeholder in text:
                 errors.append(f"{relative}: template placeholder {placeholder!r}")
-    publications = (root / "publications/index.html").read_text()
     for key in ("yang2026ocean", "wang2026tierbpf", "lin2026hybridgen", "wang2026adaptive", "wang2025cmpi", "ma2025mlr", "wang2025characterization"):
-        if f'id="{key}"' not in publications:
-            errors.append(f"Missing publication: {key}")
+        if key not in home.ids:
+            errors.append(f"Missing homepage publication: {key}")
     if errors:
         raise SystemExit("\n".join(errors))
     print(f"Verified {len(pages)} HTML pages, JSON-LD, 7 publications, and all local links/assets (baseurl={prefix!r}).")

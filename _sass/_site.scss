@@ -142,8 +142,7 @@ h3 {
   margin-top: 0.75rem;
 }
 
-.research-overview ul,
-.research-section ul {
+.research-overview ul {
   padding-left: 1.2rem;
 }
 
@@ -185,22 +184,6 @@ h3 {
   font-size: 0.85rem;
   line-height: 1.65;
   margin: 0.2rem 0 0;
-}
-
-.research-section {
-  border-top: 1px solid var(--global-divider-color);
-  padding-top: 1.4rem;
-  margin-top: 1.8rem;
-}
-
-.research-section h2 {
-  margin-top: 0;
-}
-
-.research-section .topic-label {
-  color: var(--global-text-color-light);
-  font-family: "Ubuntu Mono", ui-monospace, monospace;
-  font-size: 0.85rem;
 }
 
 .publications {

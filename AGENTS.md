@@ -18,16 +18,14 @@ Read this file before making changes. This repository is a personal academic web
 | Content                                 | File                            |
 | --------------------------------------- | ------------------------------- |
 | Homepage biography and sections         | `_pages/about.md`               |
-| Research                                | `_pages/research.md`            |
 | Industry experience                     | `_data/experience.yml`          |
 | Publication metadata, links, and BibTeX | `_bibliography/papers.bib`      |
-| Publications page structure             | `_pages/publications.md`        |
 | Email, Scholar, and LinkedIn            | `_data/socials.yml`             |
 | Site configuration                      | `_config.yml`                   |
 | Portrait                                | `assets/img/xi-sherry-wang.jpg` |
 | Colors and layout                       | `_sass/_site.scss`              |
 
-The homepage and Publications page share the same bibliography and display entries in `papers.bib` order. When adding a paper, update the expected publication keys in `scripts/check_site.py`.
+The site has a single homepage; research interests and publications are sections in `_pages/about.md`. The homepage displays bibliography entries in `papers.bib` order. When adding a paper, update the expected publication keys in `scripts/check_site.py`.
 
 ## 排版原则
 

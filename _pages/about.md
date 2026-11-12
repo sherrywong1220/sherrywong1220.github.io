@@ -59,8 +59,6 @@ When I’m away from campus and the office, you might find me hanging out in the
 - **AI/ML infrastructure:** optimizing LLM training and inference with emerging memory technologies.
 - **Parallel computing:** shared-memory communication and scalable scientific workloads.
 
-[Explore my research →]({{ '/research/' | relative_url }})
-
 </div>
 
 <section class="industry-experience" aria-labelledby="industry-experience">
@@ -84,7 +82,7 @@ When I’m away from campus and the office, you might find me hanging out in the
   </ul>
 </section>
 
-## [Publications]({{ '/publications/' | relative_url }})
+## Publications
 
 <div class="publications">
 {% bibliography %}
