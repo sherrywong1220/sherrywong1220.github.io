@@ -26,6 +26,7 @@ The homepage's Person JSON-LD lists “Xi Wang” and “Sherry Wang” as alter
 
 | BibTeX key                 | Status                              | Primary evidence                                                                                                                                                                   |
 | -------------------------- | ----------------------------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| `wang2026unison`           | arXiv preprint, v1 dated 2026-12-11 | [arXiv:2612.18092](https://arxiv.org/abs/2612.18092)                                                                                                                               |
 | `yang2026ocean`            | SC 2026, accepted / to appear       | [SC26 program](https://sc26.conference-program.com/presentation/?id=pap148&sess=sess232), [author PDF](https://asplos.dev/pdf/OCEAN.pdf), [code](https://github.com/fam-emu/OCEAN) |
 | `wang2026tierbpf`          | arXiv preprint, v2 dated 2026-09-21 | [arXiv:2604.12300](https://arxiv.org/abs/2604.12300)                                                                                                                               |
 | `lin2026hybridgen`         | arXiv preprint, 2026-04-20          | [arXiv:2604.18529](https://arxiv.org/abs/2604.18529)                                                                                                                               |
@@ -41,6 +42,7 @@ Specific reconciliation decisions:
 - mLR uses **Viktor Nikitin**, as spelled in the paper; the lab list used “Victor.”
 - The CXL characterization paper credits Xi Wang and Jie Liu equally, as stated on its first page. Its earlier preprint, [arXiv:2405.14209](https://arxiv.org/abs/2405.14209), had a different title; it is not counted as a second paper.
 - cMPI and mLR preprints are not counted separately from their SC 2025 versions.
+- Unison (added 2026-12-14 at the user's request, listed first) follows the [official arXiv BibTeX](https://arxiv.org/bibtex/2612.18092) and the v1 PDF's first page: Xi Wang, Yizhuo Liang, Taeyoon Kim, Vinicius Petrucci, Felippe Vieira Zacarias, Myeongjae Jeon, Seo Jin Park, Dong Li. The structured surname `Vieira Zacarias` follows the author's Micron address on that page. DataCite lists the arXiv DOI. No code link or venue is claimed.
 - No public code link is claimed for TierBPF or HybridGen. The anonymous artifact linked from the adaptive tuning preprint is not promoted on the homepage.
 
 ### DOI, PDF, code, and BibTeX audit — 2026-10-17

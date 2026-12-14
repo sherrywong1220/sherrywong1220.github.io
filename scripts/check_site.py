@@ -85,12 +85,12 @@ def check(root, baseurl):
         for placeholder in ("You R. Name", "you@example.com", "Write your biography here", "Albert Einstein", "555 your office"):
             if placeholder in text:
                 errors.append(f"{relative}: template placeholder {placeholder!r}")
-    for key in ("yang2026ocean", "wang2026tierbpf", "lin2026hybridgen", "wang2026adaptive", "wang2025cmpi", "ma2025mlr", "wang2025characterization"):
+    for key in ("wang2026unison", "yang2026ocean", "wang2026tierbpf", "lin2026hybridgen", "wang2026adaptive", "wang2025cmpi", "ma2025mlr", "wang2025characterization"):
         if key not in home.ids:
             errors.append(f"Missing homepage publication: {key}")
     if errors:
         raise SystemExit("\n".join(errors))
-    print(f"Verified {len(pages)} HTML pages, JSON-LD, 7 publications, and all local links/assets (baseurl={prefix!r}).")
+    print(f"Verified {len(pages)} HTML pages, JSON-LD, 8 publications, and all local links/assets (baseurl={prefix!r}).")
 
 
 if __name__ == "__main__":
