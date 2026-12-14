@@ -55,8 +55,8 @@ When I’m away from campus and the office, you might find me hanging out in the
 
 ## Research Interests
 
-- **Memory systems:** CXL memory, memory tiering, and programmable OS memory management.
 - **AI/ML infrastructure:** optimizing LLM training and inference with emerging memory technologies.
+- **Memory systems:** CXL memory, memory tiering, and programmable OS memory management.
 - **Parallel computing:** shared-memory communication and scalable scientific workloads.
 
 </div>
